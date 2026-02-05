@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NFC Seite</title>
+
+  <!-- Glitch / eckige Schrift -->
+  <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color: black;
+      text-align: center;
+    }
+
+    /* =====================
+       8-BIT OSTEREI - HOCHKANT GOLD
+       ===================== */
+    .egg {
+      display: grid;
+      grid-template-columns: repeat(7, 16px);
+      gap: 2px;
+      margin-bottom: 30px;
+    }
+
+    .pixel {
+      width: 16px;
+      height: 16px;
+      background: transparent;
+    }
+
+    .gold { background: #FFD700; } /* Goldfarbe */
+
+    /* =====================
+       TEXT
+       ===================== */
+    .blink {
+      font-size: 36px;
+      font-family: 'Rubik Glitch', sans-serif;
+      animation: blink 1.4s infinite;
+      line-height: 1.4;
+    }
+
+    @keyframes blink {
+      0%   { opacity: 1; }
+      50%  { opacity: 0.3; }
+      100% { opacity: 1; }
+    }
+
+    /* Farben pro Wort */
+    .w1 { color: #ff004c; }
+    .w2 { color: #00eaff; }
+    .w3 { color: #ffee00; }
+    .w4 { color: #9d00ff; }
+    .w5 { color: #00ff6a; }
+    .w6 { color: #ff8800; }
+  </style>
+</head>
+
+<body>
+
+  <!-- HOCHKANT-GOLD-OSTEREI -->
+  <div class="egg">
+    <!-- Zeile 1 (Spitze) -->
+    <div class="pixel"></div><div class="pixel"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel"></div><div class="pixel"></div>
+    <!-- Zeile 2 -->
+    <div class="pixel"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel"></div>
+    <!-- Zeile 3 -->
+    <div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div>
+    <!-- Zeile 4 -->
+    <div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div>
+    <!-- Zeile 5 -->
+    <div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div>
+    <!-- Zeile 6 (unten runder Abschluss) -->
+    <div class="pixel"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel gold"></div><div class="pixel"></div>
+  </div>
+
+  <!-- TEXT -->
+  <div class="blink">
+    <span class="w1">Created</span>
+    <span class="w2">by</span>
+    <span class="w3">Dominik</span>
+    <span class="w4">Stock</span>
+    <span class="w5">und</span>
+    <span class="w6">Patrick</span>
+    <span class="w1">Wiedemann</span>
+  </div>
+
+</body>
+</html>
